@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 420"
+  short_description: "双色弧线：将照片主体抠出融入粉彩双色赛事票根海报"
+  default_prompt: "Use $xxd-panel-420 to turn my photo into Duotone Event Diptych artwork."

@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 420｜Duotone Event Diptych: turns a photo into a vertical two-part poster: the upper half keeps its photographic look, while the lower half cuts out the central subject and repeats it over a flat pastel field in a duotone drawn from the photo's dominant hue. The subject fades into the field near its top and runs off the bottom edge. Oversized white block letters sit offset at the left, a calligraphic swash loops diagonally around the subject from the upper right, and thin concentric arcs spread on both sides; one complementary-colour square accents the composition. Archive numbers, a place-or-object title, smaller English, dot-marked micro labels and date ticks make the lower half read like an event ticket, without reflective copy. Outputs PNG comparisons, design-only images or device wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-420 or asks for a pastel duotone event poster with a cutout subject from a photo.",
+  "short_description": "双色弧线：将照片主体抠出融入粉彩双色赛事票根海报",
+  "zh-CN": {
+    "name": "双色弧线",
+    "tagline": "照片主体融入粉彩双色场域，巨字与花体弧线围绕成赛事票根海报。",
+    "look": "上半保留照片的真实摄影感，下半以照片主色调成中高明度的粉彩单色色场，将主体抠出后立在中轴，底部延伸出画面，上段渐隐进色场。巨大的白色字母错落出现在左侧，一笔花体连写从右上斜绕主体，细同心弧线向两侧展开，文字与主体前后穿插，局部遮挡。档案编号、取自照片地点或物件名的标题、并排的小号英文、圆点微字和日期刻度排成票根式信息；一枚互补色小方块点亮满版而有序的构图。",
+    "traits": [
+      "双色粉彩单色色场",
+      "中央抠像主体",
+      "巨型白字与花体连笔",
+      "两侧同心细弧线",
+      "档案编号与日期刻度"
+    ],
+    "good": [
+      "主体清楚的单件物品，如花朵、相机或咖啡杯",
+      "轮廓鲜明的人物或动物单人像",
+      "有明确地点或建筑主体的简洁场景"
+    ],
+    "poor": [
+      "主体很多、难以辨认中心对象的拥挤场景",
+      "主体边缘与背景混杂、难以抠像的照片",
+      "需要保留原背景细节或避免新增文字的照片"
+    ]
+  },
+  "en": {
+    "name": "Duotone Event Diptych",
+    "tagline": "Sets a cutout subject in a pastel duotone field, ringed by giant type and a calligraphic sweep.",
+    "look": "The upper half keeps the photograph's natural look. Below, the subject is cut out and placed upright on the central axis, its upper part fading into a mid-high-key pastel field drawn from the photo's dominant hue, while it runs off the bottom edge. Giant white letters sit offset at the left; one calligraphic swash loops diagonally from the upper right around the subject, with thin concentric arcs spreading to both sides and type weaving in front of and behind the cutout. Archive numbers, a title taken from a place or object in the photo, smaller English beside it, dot-marked micro labels and date ticks read like an event ticket, with one small complementary-colour square. The layout is dense and orderly, built around a central axis.",
+    "traits": [
+      "Pastel duotone field",
+      "Central cutout subject",
+      "Giant white type and calligraphic swash",
+      "Thin concentric arcs",
+      "Archive numbers and date ticks"
+    ],
+    "good": [
+      "A single clear object such as a flower, camera or coffee cup",
+      "A person or animal with a distinct outline",
+      "A simple place scene with a clear location or building subject"
+    ],
+    "poor": [
+      "Crowded scenes with many competing subjects",
+      "Photos where the subject blends into its background",
+      "Photos that must retain background detail or contain no added lettering"
+    ]
+  },
+  "ja": {
+    "name": "二色弧線ポスター",
+    "tagline": "写真の主体をパステル調の二色面に重ね、大きな文字と筆記体の弧線で囲みます。",
+    "look": "上半分には写真らしい自然な見え方が残ります。下半分では主体を切り抜いて中央に立たせ、写真の主調色から取った明るいパステル単色の面に重ねます。主体の上部は色面へ溶け込み、下端は画面の外まで伸びます。左側には大きな白い文字をずらして置き、右上から筆記体の一筆が斜めに主体を囲み、細い同心円弧が左右へ広がります。写真の場所や物の名を使ったタイトル、アーカイブ番号、小さな英語表記、点付きの小ラベルと日付目盛りがイベントチケットのように並び、補色の小さな四角が一点入ります。中央軸を保ちながら、文字と主体が前後に重なる密度のある構成です。",
+    "traits": [
+      "パステル調の二色面",
+      "中央の切り抜き主体",
+      "大きな白文字と筆記体の弧",
+      "左右に広がる細い同心円弧",
+      "番号と日付目盛り"
+    ],
+    "good": [
+      "花やカメラ、コーヒーカップなど輪郭の明瞭な物",
+      "人物や動物の単独ポートレート",
+      "建物や場所がはっきりした簡潔な風景"
+    ],
+    "poor": [
+      "主役が多く中心を定めにくい混雑した場面",
+      "主体と背景の境界が曖昧な写真",
+      "背景の細部を残したい写真や文字を加えたくない写真"
+    ]
+  },
+  "ko": {
+    "name": "투톤 아치 포스터",
+    "tagline": "사진 속 주체를 파스텔 투톤 바탕에 세우고 큰 글자와 필기체 곡선으로 둘러쌉니다.",
+    "look": "위쪽 절반은 사진의 자연스러운 촬영 느낌을 유지합니다. 아래쪽은 주체를 오려 중앙축에 세우고, 사진의 주요 색조에서 가져온 중고명도 파스텔 단색 바탕에 겹칩니다. 주체의 윗부분은 바탕 속으로 희미해지고 아래로는 화면 끝까지 이어집니다. 왼쪽에는 커다란 흰 글자를 어긋나게 배치하고, 오른쪽 위의 필기체 한 획이 주체를 비스듬히 감싸며 양쪽으로 가는 동심원 호가 펼쳐집니다. 사진 속 장소나 사물에서 가져온 제목과 기록 번호, 곁에 놓인 작은 영어 글자, 점 표시 미세 라벨과 날짜 눈금이 행사 티켓처럼 배열되고 보색의 작은 사각형 하나가 들어갑니다. 중앙축을 바탕으로 글자와 주체가 앞뒤로 교차하는 촘촘한 구성입니다.",
+    "traits": [
+      "파스텔 투톤 바탕",
+      "중앙 오려낸 주체",
+      "큰 흰 글자와 필기체 곡선",
+      "양쪽 동심원 호",
+      "기록 번호와 날짜 눈금"
+    ],
+    "good": [
+      "꽃, 카메라, 커피잔처럼 윤곽이 분명한 단일 사물",
+      "윤곽이 뚜렷한 한 사람이나 동물의 사진",
+      "건물이나 장소가 명확한 단순한 장면"
+    ],
+    "poor": [
+      "주체가 많아 중심을 잡기 어려운 복잡한 장면",
+      "주체와 배경의 경계가 불분명한 사진",
+      "배경 세부를 보존하거나 글자를 추가하지 않아야 하는 사진"
+    ]
+  },
+  "ar": {
+    "name": "ملصق القوسين بلونين",
+    "tagline": "يضع العنصر المقتطع على حقل باستيل ثنائي اللون، تحيط به حروف كبيرة وانسيابة خطية.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي الطبيعي. في الأسفل يُقتطع العنصر ويوضع منتصباً على المحور الأوسط فوق حقل باستيل أحادي اللون مستمد من اللون الغالب في الصورة؛ يذوب أعلاه تدريجياً في الحقل ويمتد أسفله إلى حافة الصورة. تصطف حروف بيضاء ضخمة بإزاحة على اليسار، وتلتف ضربة خطية واحدة قطرياً حول العنصر من أعلى اليمين، بينما تنتشر أقواس متحدة المركز رفيعة إلى الجانبين ويتداخل النص أمام العنصر وخلفه. تظهر أرقام أرشيفية وعنوان مأخوذ من مكان أو غرض في الصورة، وبجواره كتابة إنجليزية أصغر، وملصقات دقيقة منقطة وتدريجات للتاريخ، في ترتيب يشبه تذكرة فعالية؛ وتضيف مربعاً صغيراً بلون مكمّل. يحافظ التكوين الكثيف والمنظم على محور مركزي.",
+    "traits": [
+      "حقل باستيل ثنائي اللون",
+      "عنصر مقتطع في الوسط",
+      "حروف بيضاء كبيرة وانسيابة خطية",
+      "أقواس رفيعة متحدة المركز",
+      "أرقام أرشيف وتدريجات تاريخ"
+    ],
+    "good": [
+      "غرض واحد واضح مثل زهرة أو كاميرا أو فنجان قهوة",
+      "صورة لشخص واحد أو حيوان ذي حدود واضحة",
+      "مشهد بسيط يبرز مبنى أو مكاناً محدداً"
+    ],
+    "poor": [
+      "مشاهد مزدحمة بعناصر كثيرة تتنافس على مركز الصورة",
+      "صور يختلط فيها العنصر بالخلفية ويصعب اقتطاعه",
+      "صور يجب أن تحتفظ بتفاصيل خلفيتها أو تخلو من الكتابة المضافة"
+    ]
+  }
+}
